@@ -1,0 +1,33 @@
+*{
+    background-color: black;
+    color: white;
+}
+div{
+    height: 50px;
+    background-color: white;
+    width: 150px;
+    border: 2px solid aquamarine;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+    text-align: center;
+    /* padding-top: 25px; */
+    padding: 1px 2px 3px 4px;
+    margin-top: 50px;
+    
+}
+h1{
+    color: red;
+    background-color: black;
+    width: 400px;
+    border: 2px solid aquamarine;
+    text-align: center;
+    border-radius: 10px;
+}
+#Aman{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: green;
+    text-align: center;
+}

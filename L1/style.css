@@ -1,0 +1,47 @@
+
+button  {
+    color: red;
+}
+#headingOne {
+    color: purple;
+    /* By this method we can override the default header color */
+}
+#headingTwo {
+    color: orange;
+}
+.Class{
+    color: brown;
+}
+#box{
+    background-color: blue;
+    color: white;
+}
+.heading{
+    color: red;
+    text-decoration: blue wavy underline;
+
+}
+button{
+    background-color: green;
+}
+#Text{
+    text-align: center;
+    color: black;
+}
+a{
+    text-decoration: none;
+}
+#one{
+    font-family: arial;
+}
+#px1{
+    font-size: 25px;
+    line-height: normal;
+    text-transform: uppercase;
+}
+#px2{
+    font-size: 30px;
+}
+#px3{
+    font-size: 10px;
+}

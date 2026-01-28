@@ -1,0 +1,17 @@
+div{
+    background-color: violet;
+    /* in line element means that it occupies only the space it needs */
+}
+button{
+    display: block;
+    /* block element means that it occupies the whole line */
+}
+.box{
+    text-align: center;
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}

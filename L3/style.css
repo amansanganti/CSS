@@ -1,0 +1,21 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: fuchsia;
+    border: 2px solid black;
+    display: inline-block;
+}
+#box1{
+
+    background-image: url(img.avif);
+    background-size: cover;
+
+    height: 100px;
+}
+body{
+    background-image: url(2.avif);
+    background-size: cover;
+}
+h1{
+    color: white;
+}
